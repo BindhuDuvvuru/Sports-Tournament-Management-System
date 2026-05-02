@@ -83,3 +83,101 @@ A centralized platform where organizers manage tournaments, teams register, matc
 ```bash
 cd backend
 npm install
+
+Create a .env file:
+
+PORT=5000
+MONGODB_URI=mongodb://localhost:27017/sports-tournament
+JWT_SECRET=your-secret-key
+
+Run backend:
+npm run dev
+
+🎨 Frontend Setup
+cd frontend
+npm install
+npm run dev
+
+
+🌐 Access
+
+Frontend: http://localhost:5173
+
+Backend: http://localhost:5000
+
+🔌 API Endpoints
+Authentication
+POST /api/auth/register
+POST /api/auth/login
+
+Tournaments
+GET /api/tournaments
+POST /api/tournaments
+GET /api/tournaments/:id
+
+Teams
+GET /api/teams
+POST /api/teams
+GET /api/teams/:id
+
+Matches
+GET /api/matches
+POST /api/matches
+PUT /api/matches/:id
+
+Leaderboard
+GET /api/leaderboard/:tournamentId
+
+🗂 Project Structure
+sports-tournament/
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
+│   └── package.json
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── api/
+│   │   ├── components/
+│   │   ├── contexts/
+│   │   ├── hooks/
+│   │   ├── lib/
+│   │   ├── pages/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+├── .gitignore
+└── README.md
+
+🚧 Development Roadmap
+Authentication
+Tournament CRUD
+Team CRUD
+Match scheduling
+Score update
+Leaderboard logic
+
+🔥 Highlights
+Full-stack MERN project
+Real-world use case
+Role-based access
+Automated leaderboard
+
+Clean modern UI
+🚀 Future Enhancements
+Live score updates
+Notifications
+AI prediction
+Mobile app
+Analytics dashboard
+
+📄 License
+MIT License
